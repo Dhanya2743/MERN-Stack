@@ -7,6 +7,7 @@ import Service from "./pages/Service";
 import UseState from "./Hooks/UseState";  
 import UseEffect from "./Hooks/UseEffect";
 import Navbar from "./components/Navbar";
+import Form from "./components/Form";
 import { Routes,Route } from "react-router-dom";
   
 const App=()=>{
@@ -20,6 +21,7 @@ const App=()=>{
         <Route path="/service" element={<Service/>}/>
         <Route path="/usestate" element={<UseState/>}/>
         <Route path="/useeffect" element={<UseEffect/>}/>
+        <Route path="/form" element={<Form/>}/>
       </Routes>
       <Header/>
       <Footer/>

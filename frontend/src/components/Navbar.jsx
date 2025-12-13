@@ -12,6 +12,7 @@ const Navbar = () => {
             <li><Link to="/service">Service</Link></li>
             <li><Link to="/usestate">UseState</Link></li>
             <li><Link to="/useeffect">UseEffect</Link></li>
+            <li><Link to="/form">Form</Link></li>
 
         </ul>
       </nav>
