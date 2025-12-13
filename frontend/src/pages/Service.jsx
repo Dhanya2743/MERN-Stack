@@ -1,7 +1,7 @@
-import React,{usestate} from 'react'
+import React, { useState }  from 'react'
 
 const Service = () => {
-    const [show,setShow]=usestate(true);
+    const [show,setShow]=useState(true);
     const toggleShow=()=>{
         setShow(show==true?false:true)
     }
