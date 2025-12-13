@@ -1,0 +1,14 @@
+.navbar{
+    background-color:#ca5b5b;
+    overflow:hidden;
+    padding:14px 16px;
+}
+ul{
+    list-style-type:none;
+    display:flex;
+    margin:0;
+    padding:0;
+}
+div{
+    margin-top: 10px;
+}
